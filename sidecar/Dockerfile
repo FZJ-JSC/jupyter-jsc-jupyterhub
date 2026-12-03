@@ -1,4 +1,4 @@
-FROM python:3.13-alpine3.23
+FROM python:3.13-alpine3.23@sha256:bf88c40985006a79ca25458159a4da1dffc457f9ae234e948b2d6df56ca5ebd2
 
 COPY requirements_apk.txt /tmp/requirements_apk.txt
 RUN apk update && xargs -a /tmp/requirements_apk.txt apk add --no-cache

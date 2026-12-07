@@ -25,7 +25,7 @@
 # NOTE: If the image version is updated, also update it in ci/refreeze and
 #       singleuser-sample's Dockerfile!
 #
-FROM python:3.14-trixie@sha256:ad2c638e3933dac3a94f03543b45b9b3b8d5fb4580d94b8b2291ac95c2d0797b as build-stage
+FROM python:3.14-trixie@sha256:3c38ffc2e3964fa70b617e37f659fbfe6efc6bc6cebf3d5124afb6a7415d9163 as build-stage
 
 # Build wheels
 #

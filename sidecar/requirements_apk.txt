@@ -59,4 +59,4 @@ lz4-libs==1.10.0-r0
 libpq==18.7-r0
 postgresql18-client==18.7-r0
 zlib==1.4-r0
-xz-libs==5.8.4-r0
+xz-libs==5.8.5-r0

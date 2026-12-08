@@ -365,7 +365,7 @@ regex==2026.12.6
 rfc3339==6.2
     # via python-logging-loki-v2
 
-sseclient-py==2.1.0
+sseclient-py==2.1.1
     # via jupyterhub-outpostspawner
 
 toml==0.10.2

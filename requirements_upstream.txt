@@ -345,7 +345,7 @@ kubernetes==35.0.0
 msgpack==1.2.4
     # via -r unfrozen/requirements-jsc.txt
 
-protobuf==7.36.2
+protobuf==7.37.0
     # via etcdpy
 
 python-logging-loki-v2==1.1.1

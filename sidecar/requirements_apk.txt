@@ -54,7 +54,7 @@ openssh-server-common==10.2_p1-r2
 openssh-server==10.2_p1-r2
 openssh==10.2_p1-r2
 openssl-dev==3.5.10-r0
-postgresql-common==1.2-r2
+postgresql-common==1.2-r3
 lz4-libs==1.10.0-r0
 libpq==18.7-r0
 postgresql18-client==18.7-r0

@@ -295,7 +295,7 @@ durationpy==0.12
 etcdpy==0.0.0.2
     # via jupyter-jsc-custom
 
-grpcio==1.86.0
+grpcio==1.86.1
     # via etcdpy
 
 h11==0.16.0

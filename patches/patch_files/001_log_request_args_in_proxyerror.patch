@@ -1,6 +1,6 @@
 diff -Naurx .git -x node_modules -x share -x __pycache__ ../jupyterhub/jupyterhub/handlers/pages.py ../jupyterhub-patched/jupyterhub/handlers/pages.py
---- ../jupyterhub/jupyterhub/handlers/pages.py	2026-11-09 11:14:15.864286885 +0100
-+++ ../jupyterhub-patched/jupyterhub/handlers/pages.py	2026-11-09 11:15:54.417773387 +0100
+--- ../jupyterhub/jupyterhub/handlers/pages.py	2026-12-17 12:47:54.768906591 +0100
++++ ../jupyterhub-patched/jupyterhub/handlers/pages.py	2026-12-17 12:51:11.395622055 +0100
 @@ -814,7 +814,8 @@
          try:
              html = await self.render_template(f'{status_code}.html', **ns)

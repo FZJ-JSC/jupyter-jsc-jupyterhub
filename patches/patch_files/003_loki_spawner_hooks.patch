@@ -1,7 +1,7 @@
 diff -Naurx .git -x node_modules -x share -x __pycache__ ../jupyterhub/jupyterhub/handlers/base.py ../jupyterhub-patched/jupyterhub/handlers/base.py
---- ../jupyterhub/jupyterhub/handlers/base.py	2026-11-09 11:14:15.863826201 +0100
-+++ ../jupyterhub-patched/jupyterhub/handlers/base.py	2026-11-09 11:17:44.902546714 +0100
-@@ -1204,6 +1204,10 @@
+--- ../jupyterhub/jupyterhub/handlers/base.py	2026-12-17 12:47:54.768906591 +0100
++++ ../jupyterhub-patched/jupyterhub/handlers/base.py	2026-12-17 12:53:54.877470874 +0100
+@@ -1325,6 +1325,10 @@
                      'servername': server_name,
                  },
              )
@@ -12,7 +12,7 @@ diff -Naurx .git -x node_modules -x share -x __pycache__ ../jupyterhub/jupyterhu
              proxy_add_start_time = time.perf_counter()
              spawner._proxy_pending = True
              try:
-@@ -1266,6 +1270,9 @@
+@@ -1387,6 +1391,9 @@
                  status = ServerSpawnStatus.error
                  reason = ServerSpawnFailureReason.none
  

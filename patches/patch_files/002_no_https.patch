@@ -1,7 +1,7 @@
 diff -Naurx .git -x node_modules -x share -x __pycache__ ../jupyterhub/jupyterhub/app.py ../jupyterhub-patched/jupyterhub/app.py
---- ../jupyterhub/jupyterhub/app.py	2026-11-09 11:15:22.324360721 +0100
-+++ ../jupyterhub-patched/jupyterhub/app.py	2026-11-09 11:16:35.378857014 +0100
-@@ -3966,7 +3966,7 @@
+--- ../jupyterhub/jupyterhub/app.py	2026-12-17 12:49:49.712204116 +0100
++++ ../jupyterhub-patched/jupyterhub/app.py	2026-12-17 12:52:05.203936336 +0100
+@@ -4113,7 +4113,7 @@
          # start the webserver
          self.http_server = tornado.httpserver.HTTPServer(
              self.tornado_application,

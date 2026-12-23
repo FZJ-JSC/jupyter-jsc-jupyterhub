@@ -10,10 +10,10 @@
 # section.
 
 # -- jjsc customizations (own packages) --
-jupyter-jsc-custom==2.5.*
+jupyter-jsc-custom==3.*
 jupyterhub-credit-service==0.4.*
 jupyterhub-forwardbasespawner==2.1.*
-jupyterhub-outpostspawner==2.2.*
+jupyterhub-outpostspawner==3.*
 jupyterhub-unicorespawner==2.1.*
 
 # -- direct dependencies of the customizations (pinned for version control) --

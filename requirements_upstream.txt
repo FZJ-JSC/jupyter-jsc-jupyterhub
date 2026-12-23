@@ -311,7 +311,7 @@ httpx==0.28.1
 jsonformatter==0.3.4
     # via jupyter-jsc-custom
 
-jupyter-jsc-custom==2.5.20
+jupyter-jsc-custom==3.0.0rc1
     # via -r unfrozen/requirements-jsc.txt
 
 jupyterhub-credit-service==0.4.2
@@ -324,7 +324,7 @@ jupyterhub-forwardbasespawner==2.1.4
     #   jupyterhub-outpostspawner
     #   jupyterhub-unicorespawner
 
-jupyterhub-outpostspawner==2.2.13
+jupyterhub-outpostspawner==3.0.0rc1
     # via
     #   -r unfrozen/requirements-jsc.txt
     #   jupyter-jsc-custom
